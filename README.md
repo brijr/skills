@@ -26,6 +26,7 @@ npx skills add brijr/skills
 | Summarize verified shipped work | `what-shipped` |
 | Draft an auditable agent goal | `write-goal` |
 | Explicit coaching, practice, or mastery | `explain` |
+| Have the agent ask you what it needs before guessing | `ask-me` |
 | Add WebMCP tools to an existing web app | `webmcp-implementation` |
 
 Ordinary explanations need no coaching skill. Styling corrections need no product-design phase. A critique-only request stays read-only; approved implementation continues without repeated approval. Review, merge, deployment, and external messages remain distinct authorizations.
