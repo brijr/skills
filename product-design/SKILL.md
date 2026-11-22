@@ -5,7 +5,7 @@ description: Design or critique product journeys, roles, handoffs, and workflow 
 
 # Product workflow design
 
-Use for journeys spanning screens, roles, handoffs, permissions, and unresolved product decisions. A focused screen improvement belongs to `refactor-ui` when available; that is a routing distinction, not a required handoff or prerequisite.
+Use for journeys spanning screens, roles, handoffs, permissions, and unresolved product decisions. A focused fix to one screen does not need this skill.
 
 Inspect the relevant product evidence and implementation. Establish the user's job, participating roles, workflow stages, ownership of the next step, and success outcome. Trace contracts and actions before proposing behavior changes. Preserve verified rules, data meaning, and existing design language unless the requested scope includes changing them.
 

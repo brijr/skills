@@ -1,6 +1,6 @@
 ---
 name: design-goal
-description: Audit and refine the entire product interface for intentional spacing, alignment, proportion, and visual hierarchy, tracking coverage until the completion gate. Use when the user runs /design-goal or asks to audit or refine the whole UI across every screen. Not for a single-screen correction, a design-loop campaign against a contract, or product-workflow decisions.
+description: Audit and refine the entire product interface for intentional spacing, alignment, proportion, and visual hierarchy, tracking coverage until the completion gate. Use when the user runs /design-goal or asks to audit or refine the whole UI across every screen. Not for a single-screen correction or product-workflow decisions.
 ---
 
 # Refine the full interface
@@ -9,7 +9,7 @@ Make every in-scope element have intentional spacing, correct alignment, appropr
 
 This is a *refinement* pass. Keep implementation *batches* small and reviewable without shrinking *coverage*. Continue through the *inventory* until the *completion gate* is met or a genuine execution limit or blocker stops progress.
 
-A single-screen correction belongs to `refactor-ui` when available. An authorized multi-surface campaign against a shared design contract belongs to `design-loop`. Those are routing distinctions, not prerequisites.
+A check of just the screens you changed belongs to `verify-design` when available. That is a routing distinction, not a prerequisite.
 
 ## 1. Inventory and track coverage
 
